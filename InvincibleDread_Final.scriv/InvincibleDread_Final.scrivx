@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ScrivenerProject Template="No" Version="2.0" Identifier="F101AD8E-09AC-4698-9380-3580DC648872" Creator="SCRWIN-3.1.6.0" Device="DESKTOP-FJNA7F4" Author="Michael Victor Curtiss" Modified="2026-11-23 20:58:58 -0500" ModID="A443807E-6BFC-42D3-86FE-9240FC31D4B3">
+<ScrivenerProject Template="No" Version="2.0" Identifier="F101AD8E-09AC-4698-9380-3580DC648872" Creator="SCRWIN-3.1.6.0" Device="DESKTOP-Q9SIJQ0" Modified="2026-11-29 17:48:17 -0500" ModID="EC5AA241-1806-42AD-ACCD-2CA4C8D8343C">
     <Binder>
         <BinderItem UUID="F8F9FDEF-FD9F-4A8C-B33D-3434A1220ADC" Type="Text" Created="2018-11-06 10:50:52 -0500" Modified="2023-11-05 01:15:51 -0500">
             <Title>Novel Format</Title>
@@ -1056,13 +1056,13 @@
                 <TextSelection>0,0</TextSelection>
             </TextSettings>
             <Children>
-                <BinderItem UUID="9FA17878-90B8-4286-B6AC-13B8C5AF0507" Type="Text" Created="2026-10-26 16:06:50 -0500" Modified="2026-11-17 11:15:56 -0500">
+                <BinderItem UUID="9FA17878-90B8-4286-B6AC-13B8C5AF0507" Type="Text" Created="2026-10-26 16:06:50 -0500" Modified="2026-11-29 16:07:17 -0500">
                     <Title>Peddler scratch</Title>
                     <MetaData>
                         <IncludeInCompile>Yes</IncludeInCompile>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection>3602,0</TextSelection>
+                        <TextSelection>7751,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
                 <BinderItem UUID="1D758C48-C70D-4E44-A54B-261C96F07FA3" Type="Text" Created="2026-10-22 14:52:32 -0500" Modified="2026-10-26 16:06:43 -0500">
@@ -1089,7 +1089,7 @@
                         <IncludeInCompile>Yes</IncludeInCompile>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection>1369,1</TextSelection>
+                        <TextSelection>866,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
             </Children>
@@ -1365,14 +1365,14 @@
                         <TextSelection>3135,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
-                <BinderItem UUID="806CA82F-E056-4313-880C-0159FDE9BC20" Type="Text" Created="2026-10-22 14:52:39 -0500" Modified="2026-11-16 19:48:24 -0500">
+                <BinderItem UUID="806CA82F-E056-4313-880C-0159FDE9BC20" Type="Text" Created="2026-10-22 14:52:39 -0500" Modified="2026-11-29 16:16:49 -0500">
                     <Title>Peddler</Title>
                     <MetaData>
                         <IncludeInCompile>Yes</IncludeInCompile>
                         <NotesTextSelection>555,98</NotesTextSelection>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection>6060,0</TextSelection>
+                        <TextSelection>12435,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
             </Children>
@@ -1716,7 +1716,7 @@
                         <NotesTextSelection>230,0</NotesTextSelection>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection>3135,0</TextSelection>
+                        <TextSelection>3167,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
                 <BinderItem UUID="26FBE32F-BD21-47EF-A775-08EB91C92B7C" Type="Text" Created="2026-03-12 12:52:43 -0500" Modified="2026-10-26 20:59:37 -0500">
@@ -1728,7 +1728,7 @@
                         <NotesTextSelection Caret="302">0,302</NotesTextSelection>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection>20814,0</TextSelection>
+                        <TextSelection>4229,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
                 <BinderItem UUID="B2D8BB2C-F3AE-4D6F-904B-A6D3D9FE9F86" Type="Text" Created="2026-09-03 20:47:20 -0500" Modified="2026-09-09 19:56:26 -0500">
@@ -1739,7 +1739,7 @@
                         <NotesTextSelection Caret="1090">915,175</NotesTextSelection>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection Caret="23421">23414,7</TextSelection>
+                        <TextSelection Caret="1133">1109,24</TextSelection>
                     </TextSettings>
                 </BinderItem>
                 <BinderItem UUID="BD730B7F-97CA-49CE-8C3A-BD9C38E18044" Type="Text" Created="2026-03-12 12:52:43 -0500" Modified="2026-09-07 18:16:56 -0500">
@@ -1750,7 +1750,7 @@
                         <NotesTextSelection>336,0</NotesTextSelection>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection>3941,0</TextSelection>
+                        <TextSelection>3960,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
                 <BinderItem UUID="BD636ABC-52E1-469A-B2F9-1D568151A272" Type="Text" Created="2026-09-04 14:46:35 -0500" Modified="2026-09-07 19:45:54 -0500">
@@ -1760,7 +1760,7 @@
                         <IncludeInCompile>Yes</IncludeInCompile>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection>20954,0</TextSelection>
+                        <TextSelection>803,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
                 <BinderItem UUID="5E87B96C-6DD9-4352-BD07-4ACC9686F5FF" Type="Text" Created="2026-03-12 12:52:43 -0500" Modified="2026-09-04 16:31:12 -0500">
@@ -11000,15 +11000,15 @@ MORBID ANATOMY,</Title>
     <ProjectTargets Notify="No">
         <DraftTarget Type="Words" CountIncludedOnly="Yes" CurrentCompileGroupOnly="Yes" Deadline="2023-11-05 02:47:51 -0400" IgnoreDeadline="Yes">115000</DraftTarget>
         <SessionTarget Type="Words" CountDraftOnly="Yes" AllowNegatives="Yes" ResetType="Time" ResetTime="00:00" DeterminedFromDeadline="No" CanWriteOnDeadlineDate="No" WritingDays="">0</SessionTarget>
-        <PreviousSession Words="0" Characters="0" Date="2026-11-23 20:58:58 -0500"/>
+        <PreviousSession Words="0" Characters="0" Date="2026-11-29 17:48:17 -0500"/>
     </ProjectTargets>
     <TemplateFolderUUID>5C03DE09-C285-48ED-827F-78E62B7D0F72</TemplateFolderUUID>
     <BookmarksFolderUUID>69822417-D015-4BDD-90BD-18AAA6198D15</BookmarksFolderUUID>
-    <RecentWritingHistory Date="2026-11-23 00:00:00 -0500">
+    <RecentWritingHistory Date="2026-11-29 00:00:00 -0500">
         <DraftWordCount>0</DraftWordCount>
         <DraftCharCount>0</DraftCharCount>
-        <OtherWordCount>0</OtherWordCount>
-        <OtherCharCount>0</OtherCharCount>
+        <OtherWordCount>174</OtherWordCount>
+        <OtherCharCount>1111</OtherCharCount>
     </RecentWritingHistory>
     <PrintSettings PaperSize="612.0,792.0" LeftMargin="72.0" RightMargin="72.0" TopMargin="90.0" BottomMargin="90.0" PaperType="na-letter" Orientation="Portrait" ScaleFactor="1.0" HorizontallyCentered="Yes" VerticallyCentered="Yes" Collates="Yes" PagesAcross="1" PagesDown="1"/>
 </ScrivenerProject>
