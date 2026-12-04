@@ -283,7 +283,7 @@
                 <PageLayout Facing="No">No</PageLayout>
                 <TypewriterScrolling>No</TypewriterScrolling>
                 <LineNumbers Interval="1">No</LineNumbers>
-                <Selection>18847,0</Selection>
+                <Selection>17967,0</Selection>
             </Text>
             <Outliner>
                 <Columns>
@@ -327,8 +327,6 @@
                     <ItemID>806CA82F-E056-4313-880C-0159FDE9BC20</ItemID>
                 </Content>
                 <NavigationHistory CurrentIndex="199">
-                    <HistoryItem Type="BinderItems" ViewMode="Single">88FE6F58-B39A-4E46-8838-63BE707C0531</HistoryItem>
-                    <HistoryItem Type="BinderItems" ViewMode="Single">7EE0DE41-48CF-4C60-A7A4-970B2EF1743F</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">26FBE32F-BD21-47EF-A775-08EB91C92B7C</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">C8DEA8D9-C20E-4A62-8723-EADE5A3E9F9A</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">BFEA0EE5-88A9-4558-94B7-158B67661093</HistoryItem>
@@ -526,6 +524,8 @@
                     <HistoryItem Type="BinderItems" ViewMode="Single">7228FFF9-AD64-47C6-9EBC-CFEE66EA6CE1</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">7131BDA0-7F0C-4FDF-B6B3-B8BEFAAD016F</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">BBF19950-2154-4188-95E8-1E8173ECD187</HistoryItem>
+                    <HistoryItem Type="BinderItems" ViewMode="Single">806CA82F-E056-4313-880C-0159FDE9BC20</HistoryItem>
+                    <HistoryItem Type="BinderItems" ViewMode="Single">660C5D36-C1AC-49C1-9DB4-2C45D3AD77E9</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">806CA82F-E056-4313-880C-0159FDE9BC20</HistoryItem>
                 </NavigationHistory>
             </View>
