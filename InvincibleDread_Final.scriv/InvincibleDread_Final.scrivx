@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ScrivenerProject Template="No" Version="2.0" Identifier="F101AD8E-09AC-4698-9380-3580DC648872" Creator="SCRWIN-3.1.6.0" Device="DESKTOP-FJNA7F4" Author="Michael Victor Curtiss" Modified="2026-12-01 16:22:32 -0500" ModID="E6FBA072-B23B-48C9-9F3B-66CA1E04E671">
+<ScrivenerProject Template="No" Version="2.0" Identifier="F101AD8E-09AC-4698-9380-3580DC648872" Creator="SCRWIN-3.1.6.0" Device="DESKTOP-FJNA7F4" Author="Michael Victor Curtiss" Modified="2026-12-03 20:37:40 -0500" ModID="1A621CC2-E34D-4732-83F4-D79EFCDC86A7">
     <Binder>
         <BinderItem UUID="F8F9FDEF-FD9F-4A8C-B33D-3434A1220ADC" Type="Text" Created="2018-11-06 10:50:52 -0500" Modified="2023-11-05 01:15:51 -0500">
             <Title>Novel Format</Title>
@@ -1047,6 +1047,47 @@
                 <TextSelection>8625,0</TextSelection>
             </TextSettings>
         </BinderItem>
+        <BinderItem UUID="F5B899A3-7792-4D1C-9D4C-0AB1B37C0D8B" Type="Folder" Created="2026-12-02 11:56:54 -0500" Modified="2026-12-02 11:56:57 -0500">
+            <Title>Pel'sHouse</Title>
+            <MetaData>
+                <IncludeInCompile>Yes</IncludeInCompile>
+            </MetaData>
+            <TextSettings>
+                <TextSelection>0,0</TextSelection>
+            </TextSettings>
+            <Children>
+                <BinderItem UUID="4F652180-94D5-4ABF-94F4-338359A685F0" Type="Text" Created="2026-12-02 11:57:01 -0500" Modified="2026-12-03 14:08:44 -0500">
+                    <Title>Pel's Inquiry-1</Title>
+                    <MetaData>
+                        <LabelID>12</LabelID>
+                        <IncludeInCompile>Yes</IncludeInCompile>
+                    </MetaData>
+                    <TextSettings>
+                        <TextSelection>10214,0</TextSelection>
+                    </TextSettings>
+                </BinderItem>
+            </Children>
+        </BinderItem>
+        <BinderItem UUID="02A9062A-330A-4056-8534-A671C6ADAAFF" Type="Folder" Created="2026-12-03 14:56:47 -0500" Modified="2026-12-03 14:56:51 -0500">
+            <Title>Vigram'sFarm</Title>
+            <MetaData>
+                <IncludeInCompile>Yes</IncludeInCompile>
+            </MetaData>
+            <TextSettings>
+                <TextSelection>0,0</TextSelection>
+            </TextSettings>
+            <Children>
+                <BinderItem UUID="AB6DB41D-3D14-4EDD-9630-F7F02832ADFF" Type="Text" Created="2026-12-03 14:56:53 -0500" Modified="2026-12-03 14:56:58 -0500">
+                    <Title>REference</Title>
+                    <MetaData>
+                        <IncludeInCompile>Yes</IncludeInCompile>
+                    </MetaData>
+                    <TextSettings>
+                        <TextSelection>20954,0</TextSelection>
+                    </TextSettings>
+                </BinderItem>
+            </Children>
+        </BinderItem>
         <BinderItem UUID="7C1BF252-6F38-47F2-9F58-2155C68BE0ED" Type="Folder" Created="2026-10-22 14:52:18 -0500" Modified="2026-10-22 14:52:25 -0500">
             <Title>MandriPaintPeddler</Title>
             <MetaData>
@@ -1089,7 +1130,7 @@
                         <IncludeInCompile>Yes</IncludeInCompile>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection Caret="3740">3464,276</TextSelection>
+                        <TextSelection Caret="9636">9635,1</TextSelection>
                     </TextSettings>
                 </BinderItem>
             </Children>
@@ -1365,14 +1406,54 @@
                         <TextSelection>3135,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
-                <BinderItem UUID="806CA82F-E056-4313-880C-0159FDE9BC20" Type="Text" Created="2026-10-22 14:52:39 -0500" Modified="2026-12-01 16:21:02 -0500">
+                <BinderItem UUID="806CA82F-E056-4313-880C-0159FDE9BC20" Type="Text" Created="2026-10-22 14:52:39 -0500" Modified="2026-12-03 20:36:40 -0500">
                     <Title>Peddler</Title>
                     <MetaData>
                         <IncludeInCompile>Yes</IncludeInCompile>
                         <NotesTextSelection>624,0</NotesTextSelection>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection Caret="18344">18281,63</TextSelection>
+                        <TextSelection>18847,0</TextSelection>
+                    </TextSettings>
+                </BinderItem>
+                <BinderItem UUID="660C5D36-C1AC-49C1-9DB4-2C45D3AD77E9" Type="Text" Created="2026-12-03 14:57:03 -0500" Modified="2026-12-03 15:03:47 -0500">
+                    <Title>LeechFarm</Title>
+                    <MetaData>
+                        <IncludeInCompile>Yes</IncludeInCompile>
+                        <NotesTextSelection>789,0</NotesTextSelection>
+                    </MetaData>
+                    <TextSettings>
+                        <TextSelection>0,0</TextSelection>
+                    </TextSettings>
+                </BinderItem>
+                <BinderItem UUID="204CDB86-A58A-4225-A8A1-A792985DAD45" Type="Text" Created="2026-12-03 14:57:07 -0500" Modified="2026-12-03 14:57:10 -0500">
+                    <Title>Meskalim</Title>
+                    <MetaData>
+                        <IncludeInCompile>Yes</IncludeInCompile>
+                    </MetaData>
+                    <TextSettings>
+                        <TextSelection>0,0</TextSelection>
+                    </TextSettings>
+                </BinderItem>
+                <BinderItem UUID="7228FFF9-AD64-47C6-9EBC-CFEE66EA6CE1" Type="Text" Created="2026-12-02 11:57:13 -0500" Modified="2026-12-03 14:56:33 -0500">
+                    <Title>Pel'sPalace-1</Title>
+                    <MetaData>
+                        <LabelID>12</LabelID>
+                        <IncludeInCompile>Yes</IncludeInCompile>
+                        <FileExtension>rtf</FileExtension>
+                        <NotesTextSelection>288,0</NotesTextSelection>
+                    </MetaData>
+                    <TextSettings>
+                        <TextSelection>17231,0</TextSelection>
+                    </TextSettings>
+                </BinderItem>
+                <BinderItem UUID="381ED76E-7C87-4029-B667-B0F6177D87CB" Type="Text" Created="2026-12-03 13:09:48 -0500" Modified="2026-12-03 13:50:09 -0500">
+                    <Title>Pel'sTest</Title>
+                    <MetaData>
+                        <IncludeInCompile>Yes</IncludeInCompile>
+                    </MetaData>
+                    <TextSettings>
+                        <TextSelection>564,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
             </Children>
@@ -1760,7 +1841,7 @@
                         <IncludeInCompile>Yes</IncludeInCompile>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection>803,0</TextSelection>
+                        <TextSelection Caret="20954">0,20954</TextSelection>
                     </TextSettings>
                 </BinderItem>
                 <BinderItem UUID="5E87B96C-6DD9-4352-BD07-4ACC9686F5FF" Type="Text" Created="2026-03-12 12:52:43 -0500" Modified="2026-09-04 16:31:12 -0500">
@@ -1784,7 +1865,7 @@
                         <NotesTextSelection>159,0</NotesTextSelection>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection>38673,0</TextSelection>
+                        <TextSelection>14566,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
                 <BinderItem UUID="0A5F2493-848E-42FD-9E4B-CCA90EACC02D" Type="Text" Created="2026-03-12 12:52:43 -0500" Modified="2026-07-03 20:52:14 -0500">
@@ -11000,15 +11081,15 @@ MORBID ANATOMY,</Title>
     <ProjectTargets Notify="No">
         <DraftTarget Type="Words" CountIncludedOnly="Yes" CurrentCompileGroupOnly="Yes" Deadline="2023-11-05 02:47:51 -0400" IgnoreDeadline="Yes">115000</DraftTarget>
         <SessionTarget Type="Words" CountDraftOnly="Yes" AllowNegatives="Yes" ResetType="Time" ResetTime="00:00" DeterminedFromDeadline="No" CanWriteOnDeadlineDate="No" WritingDays="">0</SessionTarget>
-        <PreviousSession Words="0" Characters="0" Date="2026-12-01 16:22:32 -0500"/>
+        <PreviousSession Words="0" Characters="0" Date="2026-12-03 20:37:40 -0500"/>
     </ProjectTargets>
     <TemplateFolderUUID>5C03DE09-C285-48ED-827F-78E62B7D0F72</TemplateFolderUUID>
     <BookmarksFolderUUID>69822417-D015-4BDD-90BD-18AAA6198D15</BookmarksFolderUUID>
-    <RecentWritingHistory Date="2026-12-01 00:00:00 -0500">
+    <RecentWritingHistory Date="2026-12-03 00:00:00 -0500">
         <DraftWordCount>0</DraftWordCount>
         <DraftCharCount>0</DraftCharCount>
-        <OtherWordCount>385</OtherWordCount>
-        <OtherCharCount>2077</OtherCharCount>
+        <OtherWordCount>4475</OtherWordCount>
+        <OtherCharCount>24331</OtherCharCount>
     </RecentWritingHistory>
     <PrintSettings PaperSize="612.0,792.0" LeftMargin="72.0" RightMargin="72.0" TopMargin="90.0" BottomMargin="90.0" PaperType="na-letter" Orientation="Portrait" ScaleFactor="1.0" HorizontallyCentered="Yes" VerticallyCentered="Yes" Collates="Yes" PagesAcross="1" PagesDown="1"/>
 </ScrivenerProject>
