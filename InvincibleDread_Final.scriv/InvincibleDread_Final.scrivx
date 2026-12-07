@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ScrivenerProject Template="No" Version="2.0" Identifier="F101AD8E-09AC-4698-9380-3580DC648872" Creator="SCRWIN-3.1.6.0" Device="DESKTOP-FJNA7F4" Author="Michael Victor Curtiss" Modified="2026-12-05 16:28:15 -0500" ModID="618BE8E3-EEDC-4380-AFB6-EB87DEE9571A">
+<ScrivenerProject Template="No" Version="2.0" Identifier="F101AD8E-09AC-4698-9380-3580DC648872" Creator="SCRWIN-3.1.6.0" Device="DESKTOP-Q9SIJQ0" Modified="2026-12-06 20:05:22 -0500" ModID="C4817C8F-4756-4D15-BDC5-2B749D26941A">
     <Binder>
         <BinderItem UUID="F8F9FDEF-FD9F-4A8C-B33D-3434A1220ADC" Type="Text" Created="2018-11-06 10:50:52 -0500" Modified="2023-11-05 01:15:51 -0500">
             <Title>Novel Format</Title>
@@ -1130,7 +1130,7 @@
                         <IncludeInCompile>Yes</IncludeInCompile>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection Caret="15162">14413,749</TextSelection>
+                        <TextSelection>20432,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
             </Children>
@@ -1406,14 +1406,14 @@
                         <TextSelection>3135,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
-                <BinderItem UUID="806CA82F-E056-4313-880C-0159FDE9BC20" Type="Text" Created="2026-10-22 14:52:39 -0500" Modified="2026-12-05 16:27:34 -0500">
+                <BinderItem UUID="806CA82F-E056-4313-880C-0159FDE9BC20" Type="Text" Created="2026-10-22 14:52:39 -0500" Modified="2026-12-06 20:04:39 -0500">
                     <Title>Peddler</Title>
                     <MetaData>
                         <IncludeInCompile>Yes</IncludeInCompile>
                         <NotesTextSelection>78,0</NotesTextSelection>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection>11059,0</TextSelection>
+                        <TextSelection>16644,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
                 <BinderItem UUID="660C5D36-C1AC-49C1-9DB4-2C45D3AD77E9" Type="Text" Created="2026-12-03 14:57:03 -0500" Modified="2026-12-03 20:49:36 -0500">
@@ -1809,7 +1809,7 @@
                         <NotesTextSelection Caret="302">0,302</NotesTextSelection>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection>4229,0</TextSelection>
+                        <TextSelection Caret="11582">9638,1944</TextSelection>
                     </TextSettings>
                 </BinderItem>
                 <BinderItem UUID="B2D8BB2C-F3AE-4D6F-904B-A6D3D9FE9F86" Type="Text" Created="2026-09-03 20:47:20 -0500" Modified="2026-09-09 19:56:26 -0500">
@@ -1831,7 +1831,7 @@
                         <NotesTextSelection>336,0</NotesTextSelection>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection>3960,0</TextSelection>
+                        <TextSelection>3907,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
                 <BinderItem UUID="BD636ABC-52E1-469A-B2F9-1D568151A272" Type="Text" Created="2026-09-04 14:46:35 -0500" Modified="2026-09-07 19:45:54 -0500">
@@ -1841,7 +1841,7 @@
                         <IncludeInCompile>Yes</IncludeInCompile>
                     </MetaData>
                     <TextSettings>
-                        <TextSelection Caret="20954">0,20954</TextSelection>
+                        <TextSelection>6757,0</TextSelection>
                     </TextSettings>
                 </BinderItem>
                 <BinderItem UUID="5E87B96C-6DD9-4352-BD07-4ACC9686F5FF" Type="Text" Created="2026-03-12 12:52:43 -0500" Modified="2026-09-04 16:31:12 -0500">
@@ -9326,8 +9326,8 @@ MORBID ANATOMY,</Title>
                 <CorkboardSettings>
                     <Arrangement>Linear</Arrangement>
                     <FreeformCorkboardDocuments>
-                        <IndexCardBinderUUID Position="0.136364,0.263636" TimeStamp="2023-11-09 06:06:45 -0500">68749108-0A95-454F-90A2-3093F16D29D1</IndexCardBinderUUID>
                         <IndexCardBinderUUID Position="0.518182,0.469697" TimeStamp="2023-11-09 06:06:47 -0500">3C7BF77F-04B8-4F24-A529-2910FA9D54D7</IndexCardBinderUUID>
+                        <IndexCardBinderUUID Position="0.136364,0.263636" TimeStamp="2023-11-09 06:06:45 -0500">68749108-0A95-454F-90A2-3093F16D29D1</IndexCardBinderUUID>
                     </FreeformCorkboardDocuments>
                 </CorkboardSettings>
             </CorkboardAndOutliner>
@@ -11081,15 +11081,15 @@ MORBID ANATOMY,</Title>
     <ProjectTargets Notify="No">
         <DraftTarget Type="Words" CountIncludedOnly="Yes" CurrentCompileGroupOnly="Yes" Deadline="2023-11-05 02:47:51 -0400" IgnoreDeadline="Yes">115000</DraftTarget>
         <SessionTarget Type="Words" CountDraftOnly="Yes" AllowNegatives="Yes" ResetType="Time" ResetTime="00:00" DeterminedFromDeadline="No" CanWriteOnDeadlineDate="No" WritingDays="">0</SessionTarget>
-        <PreviousSession Words="0" Characters="0" Date="2026-12-05 16:28:15 -0500"/>
+        <PreviousSession Words="0" Characters="0" Date="2026-12-06 20:05:22 -0500"/>
     </ProjectTargets>
     <TemplateFolderUUID>5C03DE09-C285-48ED-827F-78E62B7D0F72</TemplateFolderUUID>
     <BookmarksFolderUUID>69822417-D015-4BDD-90BD-18AAA6198D15</BookmarksFolderUUID>
-    <RecentWritingHistory Date="2026-12-05 00:00:00 -0500">
+    <RecentWritingHistory Date="2026-12-06 00:00:00 -0500">
         <DraftWordCount>0</DraftWordCount>
         <DraftCharCount>0</DraftCharCount>
-        <OtherWordCount>286</OtherWordCount>
-        <OtherCharCount>1682</OtherCharCount>
+        <OtherWordCount>1032</OtherWordCount>
+        <OtherCharCount>5642</OtherCharCount>
     </RecentWritingHistory>
     <PrintSettings PaperSize="612.0,792.0" LeftMargin="72.0" RightMargin="72.0" TopMargin="90.0" BottomMargin="90.0" PaperType="na-letter" Orientation="Portrait" ScaleFactor="1.0" HorizontallyCentered="Yes" VerticallyCentered="Yes" Collates="Yes" PagesAcross="1" PagesDown="1"/>
 </ScrivenerProject>
