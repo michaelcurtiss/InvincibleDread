@@ -20,11 +20,11 @@
             <ItemID>ADA0E253-EFF5-4FE9-9D5E-2EF78D82206B</ItemID>
         </ExpandedItems>
         <Selection>
-            <ItemID>BBF19950-2154-4188-95E8-1E8173ECD187</ItemID>
+            <ItemID>806CA82F-E056-4313-880C-0159FDE9BC20</ItemID>
         </Selection>
         <SearchResultsSort Titles="Ascending" Dates="Ascending">None</SearchResultsSort>
     </Binder>
-    <Inspector Show="Yes" View="Snapshots">
+    <Inspector Show="Yes" View="Notes">
         <ShowProjectBookmarks>No</ShowProjectBookmarks>
         <ShowSimilarTexts>No</ShowSimilarTexts>
         <Collapse>CustomMetaData</Collapse>
@@ -282,7 +282,7 @@
                 <PageLayout Facing="No">No</PageLayout>
                 <TypewriterScrolling>No</TypewriterScrolling>
                 <LineNumbers Interval="1">No</LineNumbers>
-                <Selection>752,0</Selection>
+                <Selection>13457,0</Selection>
             </Text>
             <Outliner>
                 <Columns>
@@ -323,10 +323,9 @@
                 <CurrentViewMode>Single</CurrentViewMode>
                 <SelectionAffects>Current</SelectionAffects>
                 <Content>
-                    <ItemID>BBF19950-2154-4188-95E8-1E8173ECD187</ItemID>
+                    <ItemID>806CA82F-E056-4313-880C-0159FDE9BC20</ItemID>
                 </Content>
                 <NavigationHistory CurrentIndex="199">
-                    <HistoryItem Type="BinderItems" ViewMode="Single">DEA2BE64-6CD8-43E4-8A35-85AF55BEADC1</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">63025D8B-CEE5-4691-905E-4D4BD1E7A097</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">DB262068-08CA-4DDC-A61E-49A7C6095317</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">E9D4FBDE-E378-4002-AC6C-F8E2F7ECD233</HistoryItem>
@@ -526,6 +525,7 @@
                     <HistoryItem Type="BinderItems" ViewMode="Single">BBF19950-2154-4188-95E8-1E8173ECD187</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">BE4A56A3-0067-4A07-9F4C-22CD7CB95B32</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">BBF19950-2154-4188-95E8-1E8173ECD187</HistoryItem>
+                    <HistoryItem Type="BinderItems" ViewMode="Single">806CA82F-E056-4313-880C-0159FDE9BC20</HistoryItem>
                 </NavigationHistory>
             </View>
             <Text>
