@@ -20,7 +20,7 @@
             <ItemID>ADA0E253-EFF5-4FE9-9D5E-2EF78D82206B</ItemID>
         </ExpandedItems>
         <Selection>
-            <ItemID>806CA82F-E056-4313-880C-0159FDE9BC20</ItemID>
+            <ItemID>B2D8BB2C-F3AE-4D6F-904B-A6D3D9FE9F86</ItemID>
         </Selection>
         <SearchResultsSort Titles="Ascending" Dates="Ascending">None</SearchResultsSort>
     </Binder>
@@ -30,7 +30,7 @@
         <Collapse>CustomMetaData</Collapse>
         <FootnoteNumbers Prompt="No">No</FootnoteNumbers>
     </Inspector>
-    <Split>None</Split>
+    <Split>Vertical</Split>
     <BinderAffects>Current</BinderAffects>
     <Labels>
         <Binder FullWidth="No">Yes</Binder>
@@ -73,11 +73,10 @@
                 <GroupsViewMode>Scrivenings</GroupsViewMode>
                 <CurrentViewMode>Single</CurrentViewMode>
                 <SelectionAffects>Current</SelectionAffects>
-                <Content/>
+                <Content>
+                    <ItemID>B2D8BB2C-F3AE-4D6F-904B-A6D3D9FE9F86</ItemID>
+                </Content>
                 <NavigationHistory CurrentIndex="199">
-                    <HistoryItem Type="BinderItems" ViewMode="Single">BD730B7F-97CA-49CE-8C3A-BD9C38E18044</HistoryItem>
-                    <HistoryItem Type="BinderItems" ViewMode="Single">BD636ABC-52E1-469A-B2F9-1D568151A272</HistoryItem>
-                    <HistoryItem Type="BinderItems" ViewMode="Single">B2D8BB2C-F3AE-4D6F-904B-A6D3D9FE9F86</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">BD636ABC-52E1-469A-B2F9-1D568151A272</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">26FBE32F-BD21-47EF-A775-08EB91C92B7C</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">D730C3A4-E80F-481B-BACB-19102CAF3D4B</HistoryItem>
@@ -275,6 +274,9 @@
                     <HistoryItem Type="BinderItems" ViewMode="Single">26FBE32F-BD21-47EF-A775-08EB91C92B7C</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">BD730B7F-97CA-49CE-8C3A-BD9C38E18044</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">BD636ABC-52E1-469A-B2F9-1D568151A272</HistoryItem>
+                    <HistoryItem Type="BinderItems" ViewMode="Single">660C5D36-C1AC-49C1-9DB4-2C45D3AD77E9</HistoryItem>
+                    <HistoryItem Type="BinderItems" ViewMode="Single">26FBE32F-BD21-47EF-A775-08EB91C92B7C</HistoryItem>
+                    <HistoryItem Type="BinderItems" ViewMode="Single">B2D8BB2C-F3AE-4D6F-904B-A6D3D9FE9F86</HistoryItem>
                 </NavigationHistory>
             </View>
             <Text>
@@ -282,7 +284,7 @@
                 <PageLayout Facing="No">No</PageLayout>
                 <TypewriterScrolling>No</TypewriterScrolling>
                 <LineNumbers Interval="1">No</LineNumbers>
-                <Selection>13457,0</Selection>
+                <Selection>25728,0</Selection>
             </Text>
             <Outliner>
                 <Columns>
@@ -323,16 +325,9 @@
                 <CurrentViewMode>Single</CurrentViewMode>
                 <SelectionAffects>Current</SelectionAffects>
                 <Content>
-                    <ItemID>806CA82F-E056-4313-880C-0159FDE9BC20</ItemID>
+                    <ItemID>660C5D36-C1AC-49C1-9DB4-2C45D3AD77E9</ItemID>
                 </Content>
                 <NavigationHistory CurrentIndex="199">
-                    <HistoryItem Type="BinderItems" ViewMode="Single">63025D8B-CEE5-4691-905E-4D4BD1E7A097</HistoryItem>
-                    <HistoryItem Type="BinderItems" ViewMode="Single">DB262068-08CA-4DDC-A61E-49A7C6095317</HistoryItem>
-                    <HistoryItem Type="BinderItems" ViewMode="Single">E9D4FBDE-E378-4002-AC6C-F8E2F7ECD233</HistoryItem>
-                    <HistoryItem Type="BinderItems" ViewMode="Single">BA719610-BC29-48F3-BAA6-BB3A214A3441</HistoryItem>
-                    <HistoryItem Type="BinderItems" ViewMode="Single">66210888-4605-49FE-A56C-7A7D0A3B926E</HistoryItem>
-                    <HistoryItem Type="BinderItems" ViewMode="Single">9E8ECB2A-DA94-4EA6-9084-B8DC51C7CE6E</HistoryItem>
-                    <HistoryItem Type="BinderItems" ViewMode="Single">629D6348-58D9-4DD0-B7FD-B8732693DE09</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">9E8ECB2A-DA94-4EA6-9084-B8DC51C7CE6E</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">CEF96164-BC0B-448B-8C53-D9E32565A039</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">31CA8202-D170-4BEE-AA81-4149C45730BC</HistoryItem>
@@ -526,6 +521,13 @@
                     <HistoryItem Type="BinderItems" ViewMode="Single">BE4A56A3-0067-4A07-9F4C-22CD7CB95B32</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">BBF19950-2154-4188-95E8-1E8173ECD187</HistoryItem>
                     <HistoryItem Type="BinderItems" ViewMode="Single">806CA82F-E056-4313-880C-0159FDE9BC20</HistoryItem>
+                    <HistoryItem Type="BinderItems" ViewMode="Single">D6747253-E8ED-4218-962B-6530BE7FB1B3</HistoryItem>
+                    <HistoryItem Type="BinderItems" ViewMode="Single">806CA82F-E056-4313-880C-0159FDE9BC20</HistoryItem>
+                    <HistoryItem Type="BinderItems" ViewMode="Single">660C5D36-C1AC-49C1-9DB4-2C45D3AD77E9</HistoryItem>
+                    <HistoryItem Type="BinderItems" ViewMode="Single">806CA82F-E056-4313-880C-0159FDE9BC20</HistoryItem>
+                    <HistoryItem Type="BinderItems" ViewMode="Single">660C5D36-C1AC-49C1-9DB4-2C45D3AD77E9</HistoryItem>
+                    <HistoryItem Type="BinderItems" ViewMode="Single">204CDB86-A58A-4225-A8A1-A792985DAD45</HistoryItem>
+                    <HistoryItem Type="BinderItems" ViewMode="Single">660C5D36-C1AC-49C1-9DB4-2C45D3AD77E9</HistoryItem>
                 </NavigationHistory>
             </View>
             <Text>
